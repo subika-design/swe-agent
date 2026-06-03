@@ -53,7 +53,8 @@ Read our [documentation](https://swe-agent.com) to learn more:
    Reads `tasks/java_tasks.jsonl` and writes `tasks/java_tasks_sweagent.jsonl`.
 3. **Run 5 trials**:
   ```bash
-   bash run_5_trails.sh
+  mkdir trajectories
+  bash run_5_trails.sh
   ```
 4. **Predictions for evaluation** — after each trial, `run-batch` writes `preds.json` under `java_trajectories/` (one per trial directory). Use these for downstream evaluation.
 
